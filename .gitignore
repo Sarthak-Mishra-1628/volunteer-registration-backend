@@ -1,0 +1,11 @@
+/target
+*.iml
+*.log
+*.class
+*.jar
+*.war
+.idea/
+/.vscode/
+.env
+application.properties
+application.yml
